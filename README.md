@@ -1,14 +1,16 @@
-### 
+[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=aalmada&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
 
-[![My Github Stats](https://github-readme-stats.vercel.app/api?username=aalmada&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+[Website](https://antaoalmada.dev/) · [LinkedIn](https://www.linkedin.com/in/antaoalmada/) · [Bluesky](https://bsky.app/profile/antaoalmada.bsky.social)
 
-I have a deep passion for technology across the board. My journey into the world of innovative human-computer interaction began [back in the late 90s with virtual reality](https://dl.acm.org/doi/10.1145/948449.948475). Over time, I delved into camera-based full-body interaction through computer vision and explored augmented reality using devices like the Epson Moverio and Microsoft Hololens.
+My interest in human-computer interaction began [in the late 1990s with virtual reality](https://dl.acm.org/doi/10.1145/948449.948475). Since then, I've worked on camera-based interaction, computer vision and augmented reality, including the YVision framework and [EyeSpeak](https://lusovu.com/products/eyespeak/), an eye-controlled communication device. I've also explored devices such as the Epson Moverio and Microsoft HoloLens.
 
-My coding journey started on a [ZX Spectrum 48K](https://en.wikipedia.org/wiki/ZX_Spectrum), and I've since earned a Computer Science degree from the [New University of Lisbon](https://www.unl.pt/). While I spent many years working with C++, my primary coding tool of choice today is C#.
+My programming journey began on a [ZX Spectrum 48K](https://en.wikipedia.org/wiki/ZX_Spectrum), and I later earned a degree in computer science from the [New University of Lisbon](https://www.unl.pt/). After many years working with C++, I started using C# and .NET in 2002 and continue to use them today.
 
-I derive great joy from sharing my experiences and constantly expanding my knowledge alongside others. You can discover a diverse collection of repositories here, but most of my open-source projects are housed within the [NetFabric](https://github.com/NetFabric) organization.
+I enjoy sharing what I learn and learning from others. Many of my open-source projects explore enumeration in .NET and are part of the [NetFabric](https://github.com/NetFabric) organization.
 
-Additionally, I've made contributions to various projects, including:
+On [my blog](https://antaoalmada.dev/), I write about .NET, open-source development, software engineering and AI coding agents, sharing project explorations and lessons learned along the way. You can also read [the story of my .NET journey](https://antaoalmada.dev/posts/My-adventure-with-dotnet-development/).
+
+I've also contributed to projects such as:
 
 - [ReactiveUI](https://github.com/reactiveui/ReactiveUI)
 - [MixedRealityToolkit-Unity](https://github.com/microsoft/MixedRealityToolkit-Unity)
@@ -17,7 +19,7 @@ Additionally, I've made contributions to various projects, including:
 - [Kevsoft.Ssml](https://github.com/kevbite/Kevsoft.Ssml)
 - [language-ext](https://github.com/louthy/language-ext)
 
-Beyond my tech interests, I'm a devoted husband and father, and I used to be an avid BMX rider.
+Outside of technology, I'm a devoted husband and father, and a former BMX rider.
 
 <!--
 **aalmada/aalmada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
