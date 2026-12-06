@@ -6,7 +6,9 @@ My interest in human-computer interaction began [in the late 1990s with virtual 
 
 My programming journey began on a [ZX Spectrum 48K](https://en.wikipedia.org/wiki/ZX_Spectrum), and I later earned a degree in computer science from the [New University of Lisbon](https://www.unl.pt/). After many years working with C++, I started using C# and .NET in 2002 and continue to use them today.
 
-I enjoy sharing what I learn and learning from others. Many of my open-source projects explore enumeration in .NET and are part of the [NetFabric](https://github.com/NetFabric) organization.
+I enjoy sharing what I learn and learning from others. Through [NetFabric](https://github.com/NetFabric), I build open-source .NET libraries focused on efficient data processing and reusable developer tools. A central project is [NetFabric.Hyperlinq](https://github.com/NetFabric/NetFabric.Hyperlinq), a high-performance LINQ implementation for arrays, spans, and synchronous and asynchronous enumerables. The organization also includes a Roslyn analyzer and benchmarks, along with libraries for numerics, collections, assertions, code analysis, and computer vision.
+
+[![NetFabric GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NetFabric)](https://github.com/NetFabric)
 
 On [my blog](https://antaoalmada.dev/), I write about .NET, open-source development, software engineering and AI coding agents, sharing project explorations and lessons learned along the way. You can also read [the story of my .NET journey](https://antaoalmada.dev/posts/My-adventure-with-dotnet-development/).
 
